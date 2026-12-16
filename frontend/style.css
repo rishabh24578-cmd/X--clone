@@ -1,2 +1,6 @@
-body { background: #FFFFFF; color: #0F1419; font-family: sans-serif; }
-h1 { color: #1D9BF0; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #FFFFFF; color: #0F1419; font-family: sans-serif; }
+.app { display: flex; justify-content: center; min-height: 100vh; }
+.left { width: 250px; padding: 16px; border-right: 1px solid #EFF3F4; }
+.center { width: 600px; padding: 16px; border-right: 1px solid #EFF3F4; }
+.right { width: 350px; padding: 16px; }
